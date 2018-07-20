@@ -6,6 +6,8 @@ The main contributions of the paper are:
 * Gated Recurrent Unit (GRU) network and Long Short Term Memory (LSTM) network are implemented, tuned and evaluated on the performance of authorship identification.
 * Siamese network is proposed to examine the similarity of two articles. It proves to be powerful on authorship verification
 
+The original paper can be found here: 
+
 # The Approach
 They approach the authors took spans across the following - 
 ## Datasets
