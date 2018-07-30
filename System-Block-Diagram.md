@@ -1,1 +1,1 @@
-TBD
+![System Block Diagram](https://github.com/asilev/NLP_FinalProject/blob/master/doc/architecture/NLP%20Author%20Classification%20Architecture.png)
